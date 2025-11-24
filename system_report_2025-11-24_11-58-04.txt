@@ -1,0 +1,111 @@
+System Report - Genrated at 2025-11-24_11-58-04
+
+=== SYSTEM IMFORMATION ===
+Hostname: cs-846894040058-default
+Operationg System: GNU/Linux
+Kernel: 6.6.111+
+Uptime: up 2 hours, 32 minutes
+Logged-in User: pranjalagarwal9094
+
+=== CPU & MEMORY STATUS ===
+
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.3Gi        11Gi       1.1Mi       1.9Gi        13Gi
+Swap:             0B          0B          0B
+
+--- Top 5 CPU-consuming Processes ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+pranjal+    9699  149  2.8 1440580 466900 ?      Rl   11:58   0:05 /google/devshell/editor/code-oss-for-cloud-shell/node /google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs
+pranjal+    1226  1.6  4.3 33968620 715096 ?     Sl   11:09   0:48 /google/devshell/editor/code-oss-for-cloud-shell/node --dns-result-order=ipv4first /google/devshell/editor/code-oss-for-cloud-shell/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+pranjal+    1284  0.3  3.6 1830432 592332 ?      Sl   11:09   0:09 /google/devshell/editor/code-oss-for-cloud-shell/node /google/devshell/editor/code-oss-for-cloud-shell/extensions/cloudcode/dist/server/server.js --node-ipc --clientProcessId=1226
+pranjal+     494  0.2  0.0  13044  8572 ?        S<s  11:09   0:06 tmux new-session -A -D -n cloudshell -s 898464964
+pranjal+     688  0.1  0.6 11830024 108780 ?     Sl   11:09   0:04 /google/devshell/editor/code-oss-for-cloud-shell/node /google/devshell/editor/code-oss-for-cloud-shell/out/server-main.js --host=0.0.0.0 --port=971
+
+--- Top 5 Memory-consuming Processes ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+pranjal+    1226  1.6  4.3 33968620 715096 ?     Sl   11:09   0:48 /google/devshell/editor/code-oss-for-cloud-shell/node --dns-result-order=ipv4first /google/devshell/editor/code-oss-for-cloud-shell/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+pranjal+    1284  0.3  3.6 1830432 592332 ?      Sl   11:09   0:09 /google/devshell/editor/code-oss-for-cloud-shell/node /google/devshell/editor/code-oss-for-cloud-shell/extensions/cloudcode/dist/server/server.js --node-ipc --clientProcessId=1226
+pranjal+    9699  149  2.8 1440836 467072 ?      Rl   11:58   0:05 /google/devshell/editor/code-oss-for-cloud-shell/node /google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs
+pranjal+     688  0.1  0.6 11830024 108780 ?     Sl   11:09   0:04 /google/devshell/editor/code-oss-for-cloud-shell/node /google/devshell/editor/code-oss-for-cloud-shell/out/server-main.js --host=0.0.0.0 --port=971
+pranjal+    1308  0.0  0.6 2064180 103348 ?      Sl   11:09   0:00 /home/pranjalagarwal9094/.cache/cloud-code/cloudcode_cli/cloudcode_cli/869927f9/cloudcode_cli duet -trace -logtostderr
+
+=== DISK & STORAGE STATUS ===
+
+--- Disk Usage (df -h) ---
+Filesystem                         Size  Used Avail Use% Mounted on
+overlay                             95G   88G  7.1G  93% /
+tmpfs                               64M     0   64M   0% /dev
+/dev/sda1                           95G   88G  7.1G  93% /root
+/dev/disk/by-id/google-home-part1  4.8G  208M  4.4G   5% /home
+/dev/root                          2.0G  1.2G  762M  62% /usr/lib/modules
+shm                                 64M     0   64M   0% /dev/shm
+
+--- Directory Sizes in Home (~) ---
+4.0K	/home/pranjalagarwal9094/README-cloudshell.txt
+32K	/home/pranjalagarwal9094/system_monitor_project
+
+--- Top 5 Largest Directories ---
+32K	/home/pranjalagarwal9094/system_monitor_project
+4.0K	/home/pranjalagarwal9094/README-cloudshell.txt
+
+=== NETWORK STATUS ===
+
+--- Local IP Address ---
+10.88.0.3 172.17.0.1 
+
+--- Internet Connectivity Test (Ping Google) ---
+PING google.com (172.253.118.101) 56(84) bytes of data.
+64 bytes from sl-in-f101.1e100.net (172.253.118.101): icmp_seq=1 ttl=114 time=0.565 ms
+64 bytes from sl-in-f101.1e100.net (172.253.118.101): icmp_seq=2 ttl=114 time=0.313 ms
+64 bytes from sl-in-f101.1e100.net (172.253.118.101): icmp_seq=3 ttl=114 time=0.303 ms
+
+--- google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2040ms
+rtt min/avg/max/mdev = 0.303/0.393/0.565/0.121 ms
+
+--- DNS Lookup for google.com ---
+Server:		169.254.169.254
+Address:	169.254.169.254#53
+
+Non-authoritative answer:
+Name:	google.com
+Address: 172.253.118.101
+Name:	google.com
+Address: 172.253.118.102
+Name:	google.com
+Address: 172.253.118.138
+Name:	google.com
+Address: 172.253.118.139
+Name:	google.com
+Address: 172.253.118.113
+Name:	google.com
+Address: 172.253.118.100
+Name:	google.com
+Address: 2404:6800:4003:c05::64
+Name:	google.com
+Address: 2404:6800:4003:c05::8a
+Name:	google.com
+Address: 2404:6800:4003:c05::8b
+Name:	google.com
+Address: 2404:6800:4003:c05::65
+
+
+--- Default Network Route ---
+default via 10.88.0.1 dev eth0 
+10.88.0.0/16 dev eth0 proto kernel scope link src 10.88.0.3 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+
+--- Active Listening Ports ---
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+tcp   LISTEN 0      128          0.0.0.0:22         0.0.0.0:*          
+tcp   LISTEN 0      511          0.0.0.0:971        0.0.0.0:*          
+tcp   LISTEN 0      5          127.0.0.1:8998       0.0.0.0:*          
+tcp   LISTEN 0      128        127.0.0.1:42017      0.0.0.0:*          
+tcp   LISTEN 0      511        127.0.0.1:36915      0.0.0.0:*          
+tcp   LISTEN 0      128             [::]:22            [::]:*          
+tcp   LISTEN 0      4096               *:970              *:*          
+tcp   LISTEN 0      4096               *:981              *:*          
+tcp   LISTEN 0      4096               *:980              *:*          
+tcp   LISTEN 0      4096               *:900              *:*          
+tcp   LISTEN 0      4096               *:922              *:*          

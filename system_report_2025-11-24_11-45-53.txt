@@ -1,0 +1,8 @@
+System Report - Genrated at 2025-11-24_11-45-53
+
+=== SYSTEM IMFORMATION ===
+Hostname: cs-846894040058-default
+Operationg System: GNU/Linux
+Kernel: 6.6.111+
+Uptime: up 2 hours, 19 minutes
+Logged-in User: pranjalagarwal9094
